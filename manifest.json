@@ -1,6 +1,6 @@
 {
-  "name": "超超记账",
-  "short_name": "超超记账",
+  "name": "超出记账",
+  "short_name": "超出记账",
   "description": "随手记风格的个人记账工具",
   "start_url": "./",
   "scope": "./",
